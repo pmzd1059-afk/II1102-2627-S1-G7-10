@@ -22,10 +22,10 @@ apportées et les vérifications effectuées.
 
 | N° | Date | Membre | Outil IA | Demande formulée | Fichiers concernés | Contribution de l'IA | Éléments conservés | Éléments corrigés ou rejetés | Justification et vérification | Pull Request |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 27/12/2026 | Mégane | ChatGPT | Comment créer et structurer le fichier IA.md ? | IA.md | Proposition d'un journal sous forme de tableau | Tout | | | #17 |
-| 2 | 28/12/2026 | Mégane | ChatGPT | Comment régler le problème de configuration initiale du projet Maven| IA.md | Explications et suivi | | | | #16 |
-| 3 | | | | | | | | | | |
-| 4 | | | | | | | | | | |
+| 1 | 27/12/2026 | Megane | ChatGPT | Comment créer et structurer le fichier IA.md ? | IA.md | Proposition d'un journal sous forme de tableau | Tout | | | #17 |
+| 2 | 28/12/2026 | Megane | ChatGPT | Comment régler le problème de configuration initiale du projet Maven| IA.md | Explications et suivi | | | | |
+| 3 | 28/12/2026 | Megane | ChatGPT | Comment faire un diagramme de cas d'utilisation? |  diagramme_cas.drawio | Plusieurs exemples de cas d'utilisation et des etapes | | | | #16 |
+| 4 | 29/12/2026 | Megane | ChatGPT | Assistance à l'implementation du modèle métier |  model/*.java | Explication et exemple de code | | | | #18 |
 | 5 | | | | | | | | | | |
 
 ## 3. Engagement du groupe
